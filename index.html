@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio - Erick Huayllani Otarola</title>
+
+  <!-- Fuente Poppins desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Enlace al archivo de estilos externo -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>Erick Huayllani</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>¡Hola! Soy Erick</h2>
+    <p>Estudiante de ingeniería de sistemas e informática</p>
+  </section>
+
+  <section id="sobre-mi" class="mostrar">
+    <h2>Sobre mí</h2>
+    <div class="perfil">
+      <img src="img/erick.png" alt="Foto de Erick" class="foto-perfil" />
+      <div class="descripcion">
+        <p>¡Hola! Soy <strong>Erick Huayllani</strong> estudiante de Ingeniería de Sistemas apasionado por la tecnología y el desarrollo de soluciones innovadoras. Con una actitud proactiva y ganas constantes de aprender, busca superar cada reto académico y personal para crecer profesionalmente. Su dedicación y motivación lo impulsan a adquirir nuevos conocimientos y habilidades que le permitan contribuir de manera efectiva en el mundo de la informática y los sistemas. Juan está comprometido con su formación y con alcanzar la excelencia en su carrera.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="proyecto">
+      <img src="img/Captura de pantalla 2025-08-20 121526.png" alt="Captura del Proyecto 1" />
+      <h3>Landing Page de Vidríeria</h3>
+      <p>Diseño simple con enfoque visual para una Vidríeria local.</p>
+      <a href="#" target="_blank">Ver Demo</a>
+      <a href="#" target="_blank">Código Fuente</a>
+    </div>
+    <div class="proyecto">
+      <img src="img/bya123.png" alt="Captura del Proyecto 2" />
+      <h3>Dibujitos representantes del Alcalde de ate "franco vidal" y Alcalde de mazamari "shulls"</h3>
+      <p>Comité de dibujitos de Perú.</p>
+      <a href="#" target="_blank">Ver Demo</a>
+      <a href="#" target="_blank">Código Fuente</a>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>Operario de productos electrónicos</li>
+      <li>Especialista en Aseo y saneamiento</li>
+      <li>Liderazgo</li>
+      <li>Productor de cinematics y Canva</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Erick Huayllani</p>
+  </footer>
+
+  <!-- Enlace al archivo JS externo -->
+  <script src="script.js"></script>
+</body>
+
+</html>
